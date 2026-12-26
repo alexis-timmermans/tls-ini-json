@@ -1,0 +1,1 @@
+Minimal Rust CLI that merges TLS certificate INI sections from a remote URL source into compact JSON and exits cleanly on broken pipe.
