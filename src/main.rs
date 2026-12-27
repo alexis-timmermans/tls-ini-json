@@ -10,3 +10,5 @@ fn main() {
     let out = format!("{{\"url\":\"{}\",\"tls\":{{{}}}}}\n", url, pairs.join(","));
     let _ = io::stdout().write_all(out.as_bytes());
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
